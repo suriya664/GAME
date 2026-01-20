@@ -1,0 +1,265 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=3" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=180&h=180&q=80&fm=png&v=3" />
+    <link rel="shortcut icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+<link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=2" />
+<link rel="shortcut icon" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=2" />
+<title>IronPixel Studios â€” Game Development Studio</title>
+    <meta
+      name="description"
+      content="IronPixel Studios builds immersive games with world-class design, art, and engineering."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+    <style>
+      .hero-glow {
+        box-shadow: 0 0 60px rgba(99, 102, 241, 0.35);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur dark:border-slate-800/70 dark:bg-slate-950/80">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <a href="index.html" class="flex items-center gap-2 font-bold text-lg">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-600 text-white">IP</span>
+          IronPixel Studios
+        </a>
+        <nav class="hidden items-center gap-6 md:flex">
+          <a href="index.html" class="hover:text-indigo-500">Home</a>
+          <a href="home-2.html" class="hover:text-indigo-500">Home 2</a>
+          <a href="about.html" class="hover:text-indigo-500">About</a>
+          <a href="services.html" class="hover:text-indigo-500">Services</a>
+          <a href="games.html" class="hover:text-indigo-500">Games</a>
+          <a href="blog.html" class="hover:text-indigo-500">Blog</a>
+          <a href="pricing.html" class="hover:text-indigo-500">Pricing</a>
+          <a href="press-kit.html" class="hover:text-indigo-500">Press Kit</a>
+          <a href="contact.html" class="hover:text-indigo-500">Contact</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Dark</button>
+          <button id="dirToggle" class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">RTL</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="relative overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1920&q=80"
+          alt="Game development studio cinematic scene"
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+        <div class="absolute inset-0 bg-slate-950/70"></div>
+        <div class="relative mx-auto flex max-w-6xl flex-col items-center gap-6 px-4 py-28 text-center text-white">
+          <p class="rounded-full border border-white/30 px-4 py-2 text-sm uppercase tracking-widest">Next-Gen Game Studio</p>
+          <h1 class="text-4xl font-extrabold leading-tight md:text-6xl">
+            Build worlds players remember.
+          </h1>
+          <p class="max-w-xl text-lg text-slate-200">
+            IronPixel Studios crafts premium PC, console, and mobile experiences with elite art direction and engineering.
+          </p>
+          <div class="flex flex-wrap justify-center gap-3">
+            <a href="contact.html" class="hero-glow rounded-lg bg-indigo-600 px-6 py-3 font-semibold hover:bg-indigo-500">Start a project</a>
+            <a href="games.html" class="rounded-lg border border-white/40 px-6 py-3 font-semibold hover:border-indigo-300">View portfolio</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Games -->
+      <section class="mx-auto max-w-6xl px-4 py-16">
+        <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+          <div>
+            <h2 class="text-3xl font-bold">Featured Games</h2>
+            <p class="text-slate-600 dark:text-slate-300">Award-winning releases that push gameplay and visuals.</p>
+          </div>
+          <a href="games.html" class="text-indigo-600 hover:text-indigo-500">Browse all games â†’</a>
+        </div>
+        <div class="mt-8 grid gap-6 md:grid-cols-3">
+          <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=900&q=80" alt="Sci-fi game cover art" class="h-48 w-full object-cover transition duration-300 group-hover:scale-105" />
+            <div class="p-5">
+              <h3 class="text-xl font-semibold">Neon Rift</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Cyberpunk action RPG with dynamic factions.</p>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="Fantasy game environment" class="h-48 w-full object-cover transition duration-300 group-hover:scale-105" />
+            <div class="p-5">
+              <h3 class="text-xl font-semibold">Eclipse Vale</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Narrative-driven fantasy adventure.</p>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80" alt="Racing game scene" class="h-48 w-full object-cover transition duration-300 group-hover:scale-105" />
+            <div class="p-5">
+              <h3 class="text-xl font-semibold">Velocity Grid</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Competitive racer with live events.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Services Overview -->
+      <section class="bg-slate-100 dark:bg-slate-900/60">
+        <div class="mx-auto max-w-6xl px-4 py-16">
+          <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+            <div>
+              <h2 class="text-3xl font-bold">Studio Services</h2>
+              <p class="text-slate-600 dark:text-slate-300">Full-stack production from concept to launch.</p>
+            </div>
+          </div>
+          <div class="mt-8 grid gap-6 md:grid-cols-3">
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-950">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="Game design planning session" class="h-36 w-full rounded-xl object-cover" />
+              <div class="mt-4 flex items-center gap-3">
+                <span class="rounded-lg bg-indigo-100 px-3 py-1 text-sm font-semibold text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200">Design</span>
+                <h3 class="text-lg font-semibold">Game Development</h3>
+              </div>
+              <p class="mt-3 text-sm text-slate-600 dark:text-slate-300">Systems design, gameplay engineering, multiplayer, and performance optimization.</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-950">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" alt="3D artist working on character" class="h-36 w-full rounded-xl object-cover" />
+              <div class="mt-4 flex items-center gap-3">
+                <span class="rounded-lg bg-indigo-100 px-3 py-1 text-sm font-semibold text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200">Art</span>
+                <h3 class="text-lg font-semibold">Game Art & Animation</h3>
+              </div>
+              <p class="mt-3 text-sm text-slate-600 dark:text-slate-300">Stylized and realistic assets, cinematics, VFX, and motion capture pipelines.</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-950">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80" alt="Game UI interface on monitor" class="h-36 w-full rounded-xl object-cover" />
+              <div class="mt-4 flex items-center gap-3">
+                <span class="rounded-lg bg-indigo-100 px-3 py-1 text-sm font-semibold text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200">UX</span>
+                <h3 class="text-lg font-semibold">UI/UX for Games</h3>
+              </div>
+              <p class="mt-3 text-sm text-slate-600 dark:text-slate-300">Player-first HUDs, accessibility, onboarding flows, and monetization UX.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Studio Stats -->
+      <section class="mx-auto max-w-6xl px-4 py-16">
+        <div class="grid gap-8 md:grid-cols-2">
+          <div>
+            <h2 class="text-3xl font-bold">Studio Impact</h2>
+            <p class="mt-3 text-slate-600 dark:text-slate-300">A proven track record of blockbuster launches and long-tail success.</p>
+            <div class="mt-6 grid grid-cols-2 gap-4">
+              <div class="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
+                <p class="text-3xl font-bold text-indigo-600">22+</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300">Titles shipped</p>
+              </div>
+              <div class="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
+                <p class="text-3xl font-bold text-indigo-600">180M</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300">Players reached</p>
+              </div>
+              <div class="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
+                <p class="text-3xl font-bold text-indigo-600">14</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300">Global awards</p>
+              </div>
+              <div class="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
+                <p class="text-3xl font-bold text-indigo-600">6</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300">Active platforms</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800">
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80" alt="Studio achievements collage" class="h-full w-full object-cover" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="bg-slate-100 dark:bg-slate-900/60">
+        <div class="mx-auto max-w-6xl px-4 py-16">
+          <h2 class="text-3xl font-bold">Client Testimonials</h2>
+          <div class="mt-8 grid gap-6 md:grid-cols-3">
+            <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-950">
+              <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" alt="Portrait of Maya Linton" class="h-14 w-14 rounded-full object-cover" />
+              <blockquote class="mt-4 text-sm text-slate-600 dark:text-slate-300">â€œIronPixel handled our entire live ops roadmap with flawless execution.â€</blockquote>
+              <figcaption class="mt-4 text-sm font-semibold">Maya Linton, VP Publishing</figcaption>
+            </figure>
+            <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-950">
+              <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=400&q=80" alt="Portrait of Omar Reyes" class="h-14 w-14 rounded-full object-cover" />
+              <blockquote class="mt-4 text-sm text-slate-600 dark:text-slate-300">â€œTheir art team elevated every cinematic moment in our game.â€</blockquote>
+              <figcaption class="mt-4 text-sm font-semibold">Omar Reyes, Creative Director</figcaption>
+            </figure>
+            <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-950">
+              <img src="https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?auto=format&fit=crop&w=400&q=80" alt="Portrait of Hana Okafor" class="h-14 w-14 rounded-full object-cover" />
+              <blockquote class="mt-4 text-sm text-slate-600 dark:text-slate-300">â€œA partner that understands player psychology and monetization.â€</blockquote>
+              <figcaption class="mt-4 text-sm font-semibold">Hana Okafor, Product Lead</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="relative overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1600&q=80"
+          alt="Developers collaborating in studio"
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+        <div class="absolute inset-0 bg-indigo-950/70"></div>
+        <div class="relative mx-auto flex max-w-6xl flex-col items-start gap-6 px-4 py-20 text-white">
+          <h2 class="text-3xl font-bold">Ready to ship your next hit?</h2>
+          <p class="max-w-xl text-slate-200">Tell us about your vision. Weâ€™ll craft a production plan with milestones, budgets, and a player-first roadmap.</p>
+          <a href="contact.html" class="rounded-lg bg-white px-6 py-3 font-semibold text-indigo-700 hover:bg-indigo-50">Book a discovery call</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 bg-white py-10 dark:border-slate-800 dark:bg-slate-950">
+      <div class="mx-auto flex max-w-6xl flex-col gap-6 px-4 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p class="font-semibold">IronPixel Studios</p>
+          <p class="text-sm text-slate-600 dark:text-slate-400">Premium game development and live ops.</p>
+        </div>
+        <div class="flex gap-4 text-sm">
+          <a href="about.html" class="hover:text-indigo-500">About</a>
+          <a href="blog.html" class="hover:text-indigo-500">Blog</a>
+          <a href="pricing.html" class="hover:text-indigo-500">Pricing</a>
+          <a href="press-kit.html" class="hover:text-indigo-500">Press Kit</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const themeToggle = document.getElementById("themeToggle");
+      const dirToggle = document.getElementById("dirToggle");
+      const root = document.documentElement;
+      const savedTheme = localStorage.getItem("ip-theme");
+      const savedDir = localStorage.getItem("ip-dir");
+      if (savedTheme === "dark") root.classList.add("dark");
+      if (savedDir === "rtl") root.setAttribute("dir", "rtl");
+      themeToggle.textContent = root.classList.contains("dark") ? "Light" : "Dark";
+      dirToggle.textContent = root.getAttribute("dir") === "rtl" ? "LTR" : "RTL";
+      themeToggle.addEventListener("click", () => {
+        root.classList.toggle("dark");
+        const isDark = root.classList.contains("dark");
+        localStorage.setItem("ip-theme", isDark ? "dark" : "light");
+        themeToggle.textContent = isDark ? "Light" : "Dark";
+      });
+      dirToggle.addEventListener("click", () => {
+        const isRtl = root.getAttribute("dir") === "rtl";
+        root.setAttribute("dir", isRtl ? "ltr" : "rtl");
+        localStorage.setItem("ip-dir", isRtl ? "ltr" : "rtl");
+        dirToggle.textContent = isRtl ? "RTL" : "LTR";
+      });
+    </script>
+  </body>
+</html>
+
+
+
+

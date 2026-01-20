@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=3" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=180&h=180&q=80&fm=png&v=3" />
+    <link rel="shortcut icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+<link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=2" />
+<link rel="shortcut icon" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=2" />
+<title>Blog â€” IronPixel Studios</title>
+    <meta name="description" content="Insights on game development, art, and production." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur dark:border-slate-800/70 dark:bg-slate-950/80">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <a href="index.html" class="flex items-center gap-2 font-bold text-lg">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-600 text-white">IP</span>
+          IronPixel Studios
+        </a>
+        <nav class="hidden items-center gap-6 md:flex">
+          <a href="index.html" class="hover:text-indigo-500">Home</a>
+          <a href="home-2.html" class="hover:text-indigo-500">Home 2</a>
+          <a href="about.html" class="hover:text-indigo-500">About</a>
+          <a href="services.html" class="hover:text-indigo-500">Services</a>
+          <a href="games.html" class="hover:text-indigo-500">Games</a>
+          <a href="blog.html" class="hover:text-indigo-500">Blog</a>
+          <a href="pricing.html" class="hover:text-indigo-500">Pricing</a>
+          <a href="press-kit.html" class="hover:text-indigo-500">Press Kit</a>
+          <a href="contact.html" class="hover:text-indigo-500">Contact</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Dark</button>
+          <button id="dirToggle" class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">RTL</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 py-16">
+      <h1 class="text-4xl font-extrabold">Studio Blog</h1>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">Latest insights from the IronPixel team.</p>
+
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <input id="blogSearch" type="text" placeholder="Search articles..." class="w-full rounded-lg border border-slate-200 px-4 py-2 md:w-64 dark:border-slate-800 dark:bg-slate-900" />
+        <button data-category="all" class="blog-filter rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">All</button>
+        <button data-category="design" class="blog-filter rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Design</button>
+        <button data-category="engineering" class="blog-filter rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Engineering</button>
+        <button data-category="production" class="blog-filter rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Production</button>
+      </div>
+
+      <section class="mt-8 grid gap-6 md:grid-cols-3">
+        <article data-category="design" class="blog-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=900&q=80" alt="Game art direction blog thumbnail" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Crafting a Cohesive Art Direction</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">How to align concept art, lighting, and VFX across teams.</p>
+        </article>
+        <article data-category="engineering" class="blog-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Game engineering blog thumbnail" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Scaling Multiplayer Infrastructure</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Design patterns for reliable matchmaking and servers.</p>
+        </article>
+        <article data-category="production" class="blog-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="Production planning blog thumbnail" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Live Ops Roadmaps that Work</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Balancing content cadence and player retention.</p>
+        </article>
+        <article data-category="design" class="blog-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" alt="UX design for games blog thumbnail" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">UI/UX for Competitive Games</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Improving clarity and accessibility in fast-paced gameplay.</p>
+        </article>
+        <article data-category="engineering" class="blog-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Optimization blog thumbnail" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Performance Optimization Checklist</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Boosting FPS without sacrificing visuals.</p>
+        </article>
+        <article data-category="production" class="blog-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=900&q=80" alt="Team collaboration blog thumbnail" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Remote Studio Collaboration</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Tools and rituals for globally distributed teams.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white py-10 dark:border-slate-800 dark:bg-slate-950">
+      <div class="mx-auto flex max-w-6xl flex-col gap-6 px-4 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p class="font-semibold">IronPixel Studios</p>
+          <p class="text-sm text-slate-600 dark:text-slate-400">Studio insights and updates.</p>
+        </div>
+        <div class="flex gap-4 text-sm">
+          <a href="about.html" class="hover:text-indigo-500">About</a>
+          <a href="press-kit.html" class="hover:text-indigo-500">Press Kit</a>
+          <a href="contact.html" class="hover:text-indigo-500">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const themeToggle = document.getElementById("themeToggle");
+      const dirToggle = document.getElementById("dirToggle");
+      const root = document.documentElement;
+      const savedTheme = localStorage.getItem("ip-theme");
+      const savedDir = localStorage.getItem("ip-dir");
+      if (savedTheme === "dark") root.classList.add("dark");
+      if (savedDir === "rtl") root.setAttribute("dir", "rtl");
+      themeToggle.textContent = root.classList.contains("dark") ? "Light" : "Dark";
+      dirToggle.textContent = root.getAttribute("dir") === "rtl" ? "LTR" : "RTL";
+      themeToggle.addEventListener("click", () => {
+        root.classList.toggle("dark");
+        const isDark = root.classList.contains("dark");
+        localStorage.setItem("ip-theme", isDark ? "dark" : "light");
+        themeToggle.textContent = isDark ? "Light" : "Dark";
+      });
+      dirToggle.addEventListener("click", () => {
+        const isRtl = root.getAttribute("dir") === "rtl";
+        root.setAttribute("dir", isRtl ? "ltr" : "rtl");
+        localStorage.setItem("ip-dir", isRtl ? "ltr" : "rtl");
+        dirToggle.textContent = isRtl ? "RTL" : "LTR";
+      });
+
+      const blogSearch = document.getElementById("blogSearch");
+      const blogCards = Array.from(document.querySelectorAll(".blog-card"));
+      const blogFilters = document.querySelectorAll(".blog-filter");
+      let activeCategory = "all";
+
+      const applyBlogFilters = () => {
+        const term = blogSearch.value.toLowerCase();
+        blogCards.forEach((card) => {
+          const category = card.dataset.category;
+          const title = card.querySelector("h2").textContent.toLowerCase();
+          const matchesCategory = activeCategory === "all" || category === activeCategory;
+          const matchesSearch = title.includes(term);
+          card.classList.toggle("hidden", !(matchesCategory && matchesSearch));
+        });
+      };
+
+      blogFilters.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.category;
+          blogFilters.forEach((b) => b.classList.remove("bg-indigo-600", "text-white"));
+          btn.classList.add("bg-indigo-600", "text-white");
+          applyBlogFilters();
+        });
+      });
+      blogSearch.addEventListener("input", applyBlogFilters);
+    </script>
+  </body>
+</html>
+
+
+
+

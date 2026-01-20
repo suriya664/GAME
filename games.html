@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=3" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=180&h=180&q=80&fm=png&v=3" />
+    <link rel="shortcut icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+<link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=2" />
+<link rel="shortcut icon" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=2" />
+<title>Games Portfolio â€” IronPixel Studios</title>
+    <meta name="description" content="Browse IronPixel Studios portfolio with filters by platform and genre." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur dark:border-slate-800/70 dark:bg-slate-950/80">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <a href="index.html" class="flex items-center gap-2 font-bold text-lg">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-600 text-white">IP</span>
+          IronPixel Studios
+        </a>
+        <nav class="hidden items-center gap-6 md:flex">
+          <a href="index.html" class="hover:text-indigo-500">Home</a>
+          <a href="home-2.html" class="hover:text-indigo-500">Home 2</a>
+          <a href="about.html" class="hover:text-indigo-500">About</a>
+          <a href="services.html" class="hover:text-indigo-500">Services</a>
+          <a href="games.html" class="hover:text-indigo-500">Games</a>
+          <a href="blog.html" class="hover:text-indigo-500">Blog</a>
+          <a href="pricing.html" class="hover:text-indigo-500">Pricing</a>
+          <a href="press-kit.html" class="hover:text-indigo-500">Press Kit</a>
+          <a href="contact.html" class="hover:text-indigo-500">Contact</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Dark</button>
+          <button id="dirToggle" class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">RTL</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 py-16">
+      <h1 class="text-4xl font-extrabold">Games / Portfolio</h1>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">Filter by genre, platform, or engine.</p>
+
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <input id="searchInput" type="text" placeholder="Search games..." class="w-full rounded-lg border border-slate-200 px-4 py-2 md:w-64 dark:border-slate-800 dark:bg-slate-900" />
+        <button data-filter="all" class="filter-btn rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">All</button>
+        <button data-filter="rpg" class="filter-btn rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">RPG</button>
+        <button data-filter="shooter" class="filter-btn rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Shooter</button>
+        <button data-filter="strategy" class="filter-btn rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Strategy</button>
+        <button data-filter="mobile" class="filter-btn rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Mobile</button>
+      </div>
+
+      <section id="gameGrid" class="mt-8 grid gap-6 md:grid-cols-3">
+        <article data-tags="rpg pc unreal" class="game-card rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=900&q=80" alt="Neon Rift game cover" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Neon Rift</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Platform: PC/Console Â· Engine: Unreal</p>
+        </article>
+        <article data-tags="shooter console unity" class="game-card rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80" alt="Orbit Siege game cover" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Orbit Siege</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Platform: Console Â· Engine: Unity</p>
+        </article>
+        <article data-tags="strategy pc custom" class="game-card rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80" alt="Echelon Tactics game cover" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Echelon Tactics</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Platform: PC Â· Engine: Custom</p>
+        </article>
+        <article data-tags="mobile rpg unity" class="game-card rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80" alt="Skyline Drift game cover" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Skyline Drift</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Platform: Mobile Â· Engine: Unity</p>
+        </article>
+        <article data-tags="shooter pc unreal" class="game-card rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="Voidline game cover" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Voidline</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Platform: PC Â· Engine: Unreal</p>
+        </article>
+        <article data-tags="strategy mobile unity" class="game-card rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" alt="Citadel Frontier game cover" class="h-40 w-full rounded-xl object-cover" />
+          <h2 class="mt-4 text-xl font-semibold">Citadel Frontier</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Platform: Mobile Â· Engine: Unity</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white py-10 dark:border-slate-800 dark:bg-slate-950">
+      <div class="mx-auto flex max-w-6xl flex-col gap-6 px-4 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p class="font-semibold">IronPixel Studios</p>
+          <p class="text-sm text-slate-600 dark:text-slate-400">Player-first portfolio.</p>
+        </div>
+        <div class="flex gap-4 text-sm">
+          <a href="about.html" class="hover:text-indigo-500">About</a>
+          <a href="blog.html" class="hover:text-indigo-500">Blog</a>
+          <a href="press-kit.html" class="hover:text-indigo-500">Press Kit</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const themeToggle = document.getElementById("themeToggle");
+      const dirToggle = document.getElementById("dirToggle");
+      const root = document.documentElement;
+      const savedTheme = localStorage.getItem("ip-theme");
+      const savedDir = localStorage.getItem("ip-dir");
+      if (savedTheme === "dark") root.classList.add("dark");
+      if (savedDir === "rtl") root.setAttribute("dir", "rtl");
+      themeToggle.textContent = root.classList.contains("dark") ? "Light" : "Dark";
+      dirToggle.textContent = root.getAttribute("dir") === "rtl" ? "LTR" : "RTL";
+      themeToggle.addEventListener("click", () => {
+        root.classList.toggle("dark");
+        const isDark = root.classList.contains("dark");
+        localStorage.setItem("ip-theme", isDark ? "dark" : "light");
+        themeToggle.textContent = isDark ? "Light" : "Dark";
+      });
+      dirToggle.addEventListener("click", () => {
+        const isRtl = root.getAttribute("dir") === "rtl";
+        root.setAttribute("dir", isRtl ? "ltr" : "rtl");
+        localStorage.setItem("ip-dir", isRtl ? "ltr" : "rtl");
+        dirToggle.textContent = isRtl ? "RTL" : "LTR";
+      });
+
+      const searchInput = document.getElementById("searchInput");
+      const gameCards = Array.from(document.querySelectorAll(".game-card"));
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      let activeFilter = "all";
+
+      const applyFilters = () => {
+        const term = searchInput.value.toLowerCase();
+        gameCards.forEach((card) => {
+          const tags = card.dataset.tags;
+          const title = card.querySelector("h2").textContent.toLowerCase();
+          const matchesFilter = activeFilter === "all" || tags.includes(activeFilter);
+          const matchesSearch = title.includes(term) || tags.includes(term);
+          card.classList.toggle("hidden", !(matchesFilter && matchesSearch));
+        });
+      };
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeFilter = btn.dataset.filter;
+          filterButtons.forEach((b) => b.classList.remove("bg-indigo-600", "text-white"));
+          btn.classList.add("bg-indigo-600", "text-white");
+          applyFilters();
+        });
+      });
+      searchInput.addEventListener("input", applyFilters);
+    </script>
+  </body>
+</html>
+
+
+
+

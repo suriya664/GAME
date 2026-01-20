@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=3" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=180&h=180&q=80&fm=png&v=3" />
+    <link rel="shortcut icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+<link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=2" />
+<link rel="shortcut icon" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=2" />
+<title>404 â€” IronPixel Studios</title>
+    <meta name="description" content="Page not found." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <main class="flex min-h-screen items-center justify-center px-4">
+      <div class="max-w-2xl text-center">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1400&q=80" alt="Lost in a neon game world" class="h-72 w-full rounded-2xl object-cover" />
+        <h1 class="mt-8 text-5xl font-extrabold">404 â€” Level Not Found</h1>
+        <p class="mt-3 text-slate-600 dark:text-slate-300">Looks like this portal glitched. Letâ€™s teleport you back to safety.</p>
+        <a href="index.html" class="mt-6 inline-flex rounded-lg bg-indigo-600 px-6 py-3 font-semibold hover:bg-indigo-500">Return Home</a>
+        <div class="mt-6 flex justify-center gap-3">
+          <button id="themeToggle" class="rounded-lg border border-slate-300 px-3 py-1 text-xs hover:border-indigo-400 dark:border-slate-700">Dark</button>
+          <button id="dirToggle" class="rounded-lg border border-slate-300 px-3 py-1 text-xs hover:border-indigo-400 dark:border-slate-700">RTL</button>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const themeToggle = document.getElementById("themeToggle");
+      const dirToggle = document.getElementById("dirToggle");
+      const root = document.documentElement;
+      const savedTheme = localStorage.getItem("ip-theme");
+      const savedDir = localStorage.getItem("ip-dir");
+      if (savedTheme === "dark") root.classList.add("dark");
+      if (savedDir === "rtl") root.setAttribute("dir", "rtl");
+      const setThemeLabel = () => {
+        themeToggle.textContent = root.classList.contains("dark") ? "Light" : "Dark";
+      };
+      const setDirLabel = () => {
+        dirToggle.textContent = root.getAttribute("dir") === "rtl" ? "LTR" : "RTL";
+      };
+      setThemeLabel();
+      setDirLabel();
+      themeToggle.addEventListener("click", () => {
+        root.classList.toggle("dark");
+        const isDark = root.classList.contains("dark");
+        localStorage.setItem("ip-theme", isDark ? "dark" : "light");
+        setThemeLabel();
+      });
+      dirToggle.addEventListener("click", () => {
+        const isRtl = root.getAttribute("dir") === "rtl";
+        root.setAttribute("dir", isRtl ? "ltr" : "rtl");
+        localStorage.setItem("ip-dir", isRtl ? "ltr" : "rtl");
+        setDirLabel();
+      });
+    </script>
+  </body>
+</html>
+
+
+
+
