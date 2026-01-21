@@ -1,21 +1,41 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" dir="ltr" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
+        <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
     <link rel="icon" type="image/png" sizes="32x32" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
     <link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=3" />
     <link rel="apple-touch-icon" sizes="180x180" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=180&h=180&q=80&fm=png&v=3" />
     <link rel="shortcut icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
-<link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=2" />
-<link rel="shortcut icon" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=2" />
 <title>404 â€” IronPixel Studios</title>
     <meta name="description" content="Page not found." />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = { darkMode: "class" };
     </script>
+    <style>
+      @media (max-width: 1023px) {
+        body { text-align: center; }
+        main, footer { text-align: center; }
+        main .flex, footer .flex { justify-content: center; }
+        main .grid, footer .grid { justify-items: center; }
+        main .inline-flex, footer .inline-flex { justify-content: center; }
+        main a, main button, footer a, footer button { margin-left: auto; margin-right: auto; }
+        main .text-left,
+        main .md\:text-left,
+        main .lg\:text-left,
+        footer .text-left,
+        footer .md\:text-left,
+        footer .lg\:text-left {
+          text-align: center !important;
+        }
+        header .main-nav,
+        header .header-actions {
+          display: none !important;
+        }
+      }
+    </style>
   </head>
   <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
     <main class="flex min-h-screen items-center justify-center px-4">
@@ -24,9 +44,21 @@
         <h1 class="mt-8 text-5xl font-extrabold">404 â€” Level Not Found</h1>
         <p class="mt-3 text-slate-600 dark:text-slate-300">Looks like this portal glitched. Letâ€™s teleport you back to safety.</p>
         <a href="index.html" class="mt-6 inline-flex rounded-lg bg-indigo-600 px-6 py-3 font-semibold hover:bg-indigo-500">Return Home</a>
-        <div class="mt-6 flex justify-center gap-3">
-          <button id="themeToggle" class="rounded-lg border border-slate-300 px-3 py-1 text-xs hover:border-indigo-400 dark:border-slate-700">Dark</button>
-          <button id="dirToggle" class="rounded-lg border border-slate-300 px-3 py-1 text-xs hover:border-indigo-400 dark:border-slate-700">RTL</button>
+        <div class="hidden items-center gap-2 lg:flex">
+          <button id="themeToggle" class="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-300 text-slate-600 hover:border-indigo-400 dark:border-slate-700 dark:text-slate-200" aria-label="Toggle theme">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3a9 9 0 1 0 9 9A9 9 0 0 1 12 3z" />
+            </svg>
+            <span class="sr-only">Toggle theme</span>
+          </button>
+          <button id="dirToggle" class="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-300 text-slate-600 hover:border-indigo-400 dark:border-slate-700 dark:text-slate-200" aria-label="Toggle direction">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 8l-4 4 4 4" />
+              <path d="M3 12h14" />
+              <path d="M17 8l4 4-4 4" />
+            </svg>
+            <span class="sr-only">Toggle direction</span>
+          </button>
         </div>
       </div>
     </main>
@@ -40,10 +72,20 @@
       if (savedTheme === "dark") root.classList.add("dark");
       if (savedDir === "rtl") root.setAttribute("dir", "rtl");
       const setThemeLabel = () => {
-        themeToggle.textContent = root.classList.contains("dark") ? "Light" : "Dark";
+        const isDark = root.classList.contains("dark");
+        const label = isDark ? "Light mode" : "Dark mode";
+        themeToggle.setAttribute("aria-label", label);
+        themeToggle.setAttribute("title", label);
+        const themeText = themeToggle.querySelector(".sr-only");
+        if (themeText) themeText.textContent = label;
       };
       const setDirLabel = () => {
-        dirToggle.textContent = root.getAttribute("dir") === "rtl" ? "LTR" : "RTL";
+        const isRtl = root.getAttribute("dir") === "rtl";
+        const label = isRtl ? "Switch to LTR" : "Switch to RTL";
+        dirToggle.setAttribute("aria-label", label);
+        dirToggle.setAttribute("title", label);
+        const dirText = dirToggle.querySelector(".sr-only");
+        if (dirText) dirText.textContent = label;
       };
       setThemeLabel();
       setDirLabel();
@@ -62,6 +104,10 @@
     </script>
   </body>
 </html>
+
+
+
+
 
 
 

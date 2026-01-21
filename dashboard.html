@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=3" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=180&h=180&q=80&fm=png&v=3" />
+    <link rel="shortcut icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
+<title>Dashboard â€” IronPixel Studios</title>
+    <meta name="description" content="IronPixel Studios client dashboard." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+    <style>
+      .dashboard-view main,
+      .dashboard-view aside {
+        text-align: center;
+      }
+      .dashboard-view main .flex,
+      .dashboard-view aside .flex {
+        justify-content: center;
+      }
+      .dashboard-view main .grid,
+      .dashboard-view aside .grid {
+        justify-items: center;
+      }
+      .dashboard-view main .inline-flex,
+      .dashboard-view aside .inline-flex {
+        justify-content: center;
+      }
+      .dashboard-view main a,
+      .dashboard-view main button,
+      .dashboard-view aside a,
+      .dashboard-view aside button {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .dashboard-view main .text-left,
+      .dashboard-view main .md\:text-left,
+      .dashboard-view main .lg\:text-left,
+      .dashboard-view aside .text-left,
+      .dashboard-view aside .md\:text-left,
+      .dashboard-view aside .lg\:text-left {
+        text-align: center !important;
+      }
+      @media (max-width: 1023px) {
+        body { text-align: center; }
+        main, footer { text-align: center; }
+        main .flex, footer .flex { justify-content: center; }
+        main .grid, footer .grid { justify-items: center; }
+        main .inline-flex, footer .inline-flex { justify-content: center; }
+        main a, main button, footer a, footer button { margin-left: auto; margin-right: auto; }
+        main .text-left,
+        main .md\:text-left,
+        main .lg\:text-left,
+        footer .text-left,
+        footer .md\:text-left,
+        footer .lg\:text-left {
+          text-align: center !important;
+        }
+        header .main-nav {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="dashboard-view bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <div class="flex items-center gap-3">
+          <!-- Hamburger (left) -->
+          <button id="menuToggle" class="inline-flex items-center justify-center rounded-lg border border-slate-200 p-2 hover:border-indigo-400 dark:border-slate-800 lg:hidden" aria-label="Open menu">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+          <div class="flex items-center gap-2">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 text-white">IP</span>
+            <span class="font-semibold">Dashboard</span>
+          </div>
+        </div>
+        <div class="header-actions flex items-center gap-3">
+          <button class="hidden rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800 lg:inline-flex">Notifications</button>
+          <button class="inline-flex rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex max-w-6xl gap-6 px-4 py-8">
+      <!-- Sidebar (desktop) -->
+      <aside class="hidden w-64 flex-shrink-0 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 lg:block">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-600 text-white">IP</span>
+          <div>
+            <p class="text-sm font-semibold">IronPixel</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Client Dashboard</p>
+          </div>
+        </div>
+        <nav class="mt-6 space-y-2 text-sm">
+          <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 font-semibold text-indigo-600 bg-indigo-50 dark:bg-indigo-500/10">Overview</a>
+          <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Projects</a>
+          <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Milestones</a>
+          <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Assets</a>
+        </nav>
+        <div class="mt-6 border-t border-slate-200 pt-4 text-sm dark:border-slate-800">
+          <p class="text-xs uppercase tracking-widest text-slate-500">Admin Panel</p>
+          <div class="mt-3 space-y-2">
+            <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">User Management</a>
+            <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Billing</a>
+            <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Access Logs</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="flex-1 space-y-6">
+        <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <h1 class="text-2xl font-bold">Welcome back, Producer</h1>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Track builds, milestones, and live operations for your active titles.</p>
+        </section>
+        <section class="grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <p class="text-sm text-slate-500">Active Builds</p>
+            <p class="mt-2 text-3xl font-bold text-indigo-600">12</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <p class="text-sm text-slate-500">Milestones</p>
+            <p class="mt-2 text-3xl font-bold text-indigo-600">5</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <p class="text-sm text-slate-500">Open Tasks</p>
+            <p class="mt-2 text-3xl font-bold text-indigo-600">24</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile/Tablet Drawer -->
+    <div id="drawer" class="fixed inset-0 z-50 hidden">
+      <div class="absolute inset-0 bg-slate-950/60"></div>
+      <aside class="absolute left-0 top-0 h-full w-72 bg-white p-6 shadow-xl dark:bg-slate-900">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-600 text-white">IP</span>
+            <div>
+              <p class="text-sm font-semibold">IronPixel</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Client Dashboard</p>
+            </div>
+          </div>
+          <button id="drawerClose" class="rounded-lg border border-slate-200 p-2 hover:border-indigo-400 dark:border-slate-800" aria-label="Close menu">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 6l12 12M18 6l-12 12" />
+            </svg>
+          </button>
+        </div>
+        <nav class="mt-6 space-y-2 text-sm">
+          <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 font-semibold text-indigo-600 bg-indigo-50 dark:bg-indigo-500/10">Overview</a>
+          <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Projects</a>
+          <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Milestones</a>
+          <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Assets</a>
+        </nav>
+        <div class="mt-6 border-t border-slate-200 pt-4 text-sm dark:border-slate-800">
+          <p class="text-xs uppercase tracking-widest text-slate-500">Admin Panel</p>
+          <div class="mt-3 space-y-2">
+            <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">User Management</a>
+            <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Billing</a>
+            <a href="#" class="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Access Logs</a>
+          </div>
+        </div>
+        <div class="mt-6 border-t border-slate-200 pt-4 text-sm dark:border-slate-800">
+          <p class="text-xs uppercase tracking-widest text-slate-500">Account</p>
+          <div class="mt-3 grid gap-2">
+            <button class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Notifications</button>
+            <button class="rounded-lg bg-indigo-600 px-3 py-2 text-sm font-semibold text-white hover:bg-indigo-500">Logout</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const drawer = document.getElementById("drawer");
+      const drawerClose = document.getElementById("drawerClose");
+      menuToggle.addEventListener("click", () => drawer.classList.remove("hidden"));
+      drawerClose.addEventListener("click", () => drawer.classList.add("hidden"));
+      drawer.addEventListener("click", (e) => {
+        if (e.target === drawer) drawer.classList.add("hidden");
+      });
+    </script>
+  </body>
+</html>
+
+
+
+

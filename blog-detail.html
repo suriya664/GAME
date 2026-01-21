@@ -1,21 +1,41 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" dir="ltr" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
+        <link rel="icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=48&h=48&q=80&fm=png&v=3" />
     <link rel="icon" type="image/png" sizes="32x32" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
     <link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=3" />
     <link rel="apple-touch-icon" sizes="180x180" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=180&h=180&q=80&fm=png&v=3" />
     <link rel="shortcut icon" href="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=3" />
-<link rel="icon" type="image/png" sizes="16x16" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=16&h=16&q=80&fm=png&v=2" />
-<link rel="shortcut icon" href="https://images.unsplash.com/photo-1484820546094-b1a5c7f6d1b2?auto=format&fit=crop&w=32&h=32&q=80&fm=png&v=2" />
 <title>Blog Details â€” IronPixel Studios</title>
     <meta name="description" content="Detailed article from the IronPixel Studios blog." />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = { darkMode: "class" };
     </script>
+    <style>
+      @media (max-width: 1023px) {
+        body { text-align: center; }
+        main, footer { text-align: center; }
+        main .flex, footer .flex { justify-content: center; }
+        main .grid, footer .grid { justify-items: center; }
+        main .inline-flex, footer .inline-flex { justify-content: center; }
+        main a, main button, footer a, footer button { margin-left: auto; margin-right: auto; }
+        main .text-left,
+        main .md\:text-left,
+        main .lg\:text-left,
+        footer .text-left,
+        footer .md\:text-left,
+        footer .lg\:text-left {
+          text-align: center !important;
+        }
+        header .main-nav,
+        header .header-actions {
+          display: none !important;
+        }
+      }
+    </style>
   </head>
   <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
     <header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur dark:border-slate-800/70 dark:bg-slate-950/80">
@@ -24,7 +44,7 @@
           <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-600 text-white">IP</span>
           IronPixel Studios
         </a>
-        <nav class="hidden items-center gap-6 md:flex">
+        <nav class="main-nav hidden items-center gap-6 lg:flex">
           <a href="index.html" class="hover:text-indigo-500">Home</a>
           <a href="home-2.html" class="hover:text-indigo-500">Home 2</a>
           <a href="about.html" class="hover:text-indigo-500">About</a>
@@ -34,10 +54,50 @@
           <a href="pricing.html" class="hover:text-indigo-500">Pricing</a>
           <a href="press-kit.html" class="hover:text-indigo-500">Press Kit</a>
           <a href="contact.html" class="hover:text-indigo-500">Contact</a>
+          <a href="login.html" class="rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-semibold hover:border-indigo-400 dark:border-slate-800">Login</a>
+          <a href="register.html" class="rounded-lg bg-indigo-600 px-3 py-1.5 text-sm font-semibold text-white hover:bg-indigo-500">Register</a>
         </nav>
-        <div class="flex items-center gap-2">
-          <button id="themeToggle" class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">Dark</button>
-          <button id="dirToggle" class="rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-indigo-400 dark:border-slate-800">RTL</button>
+        <details class="relative lg:hidden" id="mobileMenu">
+          <summary class="list-none rounded-lg border border-slate-200 p-2 hover:border-indigo-400 dark:border-slate-800">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </summary>
+          <div class="absolute right-0 mt-3 w-64 rounded-2xl border border-slate-200 bg-white p-4 shadow-lg dark:border-slate-800 dark:bg-slate-900">
+            <a href="index.html" class="flex items-center gap-2 font-semibold">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 text-white">IP</span>
+              IronPixel Studios
+            </a>
+            <nav class="mt-4 grid gap-2 text-sm">
+              <a href="index.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Home</a>
+              <a href="home-2.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Home 2</a>
+              <a href="about.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">About</a>
+              <a href="services.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Services</a>
+              <a href="games.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Games</a>
+              <a href="blog.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Blog</a>
+              <a href="pricing.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Pricing</a>
+              <a href="press-kit.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Press Kit</a>
+              <a href="contact.html" class="rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+              <a href="login.html" class="rounded-lg px-3 py-2 font-semibold text-indigo-600 hover:bg-slate-100 dark:hover:bg-slate-800">Login</a>
+              <a href="register.html" class="rounded-lg bg-indigo-600 px-3 py-2 font-semibold text-white hover:bg-indigo-500">Register</a>
+            </nav>
+          </div>
+        </details>
+        <div class="header-actions hidden items-center gap-2 lg:flex">
+          <button id="themeToggle" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:border-indigo-400 dark:border-slate-800 dark:text-slate-200" aria-label="Toggle theme">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3a9 9 0 1 0 9 9A9 9 0 0 1 12 3z" />
+            </svg>
+            <span class="sr-only">Toggle theme</span>
+          </button>
+          <button id="dirToggle" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:border-indigo-400 dark:border-slate-800 dark:text-slate-200" aria-label="Toggle direction">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 8l-4 4 4 4" />
+              <path d="M3 12h14" />
+              <path d="M17 8l4 4-4 4" />
+            </svg>
+            <span class="sr-only">Toggle direction</span>
+          </button>
         </div>
       </div>
     </header>
@@ -125,23 +185,43 @@
       const savedDir = localStorage.getItem("ip-dir");
       if (savedTheme === "dark") root.classList.add("dark");
       if (savedDir === "rtl") root.setAttribute("dir", "rtl");
-      themeToggle.textContent = root.classList.contains("dark") ? "Light" : "Dark";
-      dirToggle.textContent = root.getAttribute("dir") === "rtl" ? "LTR" : "RTL";
+      const setThemeLabel = () => {
+        const isDark = root.classList.contains("dark");
+        const label = isDark ? "Light mode" : "Dark mode";
+        themeToggle.setAttribute("aria-label", label);
+        themeToggle.setAttribute("title", label);
+        const themeText = themeToggle.querySelector(".sr-only");
+        if (themeText) themeText.textContent = label;
+      };
+      const setDirLabel = () => {
+        const isRtl = root.getAttribute("dir") === "rtl";
+        const label = isRtl ? "Switch to LTR" : "Switch to RTL";
+        dirToggle.setAttribute("aria-label", label);
+        dirToggle.setAttribute("title", label);
+        const dirText = dirToggle.querySelector(".sr-only");
+        if (dirText) dirText.textContent = label;
+      };
+      setThemeLabel();
+      setDirLabel();
       themeToggle.addEventListener("click", () => {
         root.classList.toggle("dark");
         const isDark = root.classList.contains("dark");
         localStorage.setItem("ip-theme", isDark ? "dark" : "light");
-        themeToggle.textContent = isDark ? "Light" : "Dark";
+        setThemeLabel();
       });
       dirToggle.addEventListener("click", () => {
         const isRtl = root.getAttribute("dir") === "rtl";
         root.setAttribute("dir", isRtl ? "ltr" : "rtl");
         localStorage.setItem("ip-dir", isRtl ? "ltr" : "rtl");
-        dirToggle.textContent = isRtl ? "RTL" : "LTR";
+        setDirLabel();
       });
     </script>
   </body>
 </html>
+
+
+
+
 
 
 
